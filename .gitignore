@@ -1,0 +1,16 @@
+# Dépendances
+node_modules/
+
+# Compilation
+dist/
+build/
+
+# Secrets : JAMAIS sur GitHub
+.env
+.env.local
+.env.*.local
+
+# Système et éditeur
+.DS_Store
+Thumbs.db
+*.log
